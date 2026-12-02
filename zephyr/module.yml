@@ -1,0 +1,7 @@
+name: libavc
+build:
+  cmake-ext: True
+  kconfig-ext: True
+security:
+  external-references:
+    - pkg:github/ittiam-systems/libavc@3c2c11ca0e79409852ac232ea5d9e2a169b65936
